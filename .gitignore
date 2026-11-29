@@ -1,3 +1,6 @@
 /work/
 /site/node_modules/
+/site/.openai/hosting.json
 __pycache__/
+.~lock.*#
+~$*
