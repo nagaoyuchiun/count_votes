@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f3a">
+  <title>全國總覽｜臺灣選票觀測</title>
+  <link rel="icon" href="icons.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+  <script defer src="data/overview.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content" id="skiplink">跳至主要內容</a>
+  <aside id="sidebar" aria-label="主要選單">
+    <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>臺灣選票觀測</span></a>
+    <nav id="navigation" aria-label="縣市導覽"></nav>
+    <nav class="nav-foot" aria-label="分析資料"><a href="#method">計算方式</a><a href="#sources">資料來源</a></nav>
+  </aside>
+  <button id="shade" aria-label="關閉選單" hidden></button>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="crumb-wrap"><button class="menu-toggle" id="menu-toggle" aria-label="開啟選單" aria-controls="sidebar" aria-expanded="false">☰</button><a href="#home">選票觀測</a><span aria-hidden="true">／</span><span id="crumb">全國總覽</span></div>
+      <span class="edition">民國 115 年<span class="desktop">・縣市長選舉</span></span>
+    </header>
+    <main id="content" tabindex="-1"></main>
+  </div>
+  <dialog id="station-dialog"><button id="close-dialog" class="close" aria-label="關閉明細">×</button><div id="dialog-content"></div></dialog>
+  <template id="geo-template">__COUNTY_MAP__</template>
+</body>
+</html>
